@@ -11,6 +11,63 @@
       <a href="/" class="logo">
         <img src="img/logo pokedex.png" alt="Logo pokedex" />
       </a>
+      <form>
+        <div class="form-group">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="icon-search"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"
+            />
+          </svg>
+          <input type="search" placeholder="Buscar nombre de Pokemon" />
+        </div>
+        <button class="boton-search">Buscar</button>
+      </form>
     </header>
+    <div class="container-filter">
+      <div class="container-filter">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="icon"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M10.5 6h9.75M10.5 6a1.5 1.5 0 1 1-3 0m3 0a1.5 1.5 0 1 0-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m-9.75 0h9.75"
+          />
+        </svg>
+      </div>
+      <span> Filtrar</span>
+    </div>
+    <main class="card-list-pokemon container">
+      <a href="pokemon.html" class="card-pokemon">
+        <div class="card-img">
+          <img
+            src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/001.png"
+            alt="Pokemon bulbasour"
+          />
+        </div>
+        <div class="card-info">
+          <span class="pokemon-id">N° 01</span>
+          <h3>Bulbasour</h3>
+          <div class="card-types">
+            <span class="grass">Planta</span>
+            <span class="poison">Veneno</span>
+          </div>
+        </div>
+      </a>
+    </main>
   </body>
 </html>
