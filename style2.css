@@ -71,7 +71,7 @@ header form{
 .icon-search{
     width: 20px;
     height: 20px;
-    stroke: #4d5b64 grey;
+    stroke: #757575;
 }
 .btn-search{
     border: none;
@@ -88,4 +88,19 @@ header form{
 .btn-search:hover{
     background-color: var(--color-primary-hover);
     color: black;
+}
+.container-filter{
+    display: flex;
+}
+.icon-filter{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+.icon-filter .icon{
+    width: 40px;
+    height: 40px;
+    stroke: #757575;
 }
