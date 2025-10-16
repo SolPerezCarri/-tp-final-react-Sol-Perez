@@ -223,7 +223,7 @@ margin-bottom: 15px;
     padding-top: 140px;
     transition: all .3s linear;
 }
-.container-filters.active{
+.container-filters{
     left: 0;
 }
 .filter-by-type{
