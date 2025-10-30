@@ -2,7 +2,6 @@ import React from 'react'
 import { Link } from 'react-router-dom';
 
 export const Card = ({pokemon}) => {
-  console.log ("Pokemon recibido en card:" , pokemon);
   return (
     <Link to={`/pokemon/${pokemon.id}`} className='card-pokemon'>
     <div className='card-img'>

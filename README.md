@@ -1,16 +1,81 @@
-# React + Vite
+# 🧩 Pokedex React – Trabajo Final
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Una aplicación web desarrollada en **React** que muestra un listado de Pokémon obtenidos desde la **PokeAPI**.  
+Permite buscar, explorar y ver el detalle de cada Pokémon con información visual y estadísticas.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tecnologías utilizadas
 
-## React Compiler
+- ⚛️ **React**
+- 🧭 **React Router DOM**
+- **JavaScript**
+- 🎨 **CSS**
+- ⚡ **Vite**
+- 🌐 **PokeAPI**
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+---
 
-## Expanding the ESLint configuration
+## ✨ Características principales
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 📋 Listado de Pokémon cargados dinámicamente desde la API.
+- 🔎 Búsqueda de Pokémon por nombre.
+- 🧭 Navegación entre páginas con **React Router**.
+- 📖 Página de detalle con imagen, tipos, peso, altura y estadísticas.
+- ➕ Función **“Cargar más”** para mostrar más Pokémon sin recargar la página.
+- 📱 Diseño **responsive** adaptable a todos los dispositivos.
+- 🎨 Fondo dinámico: fondo especial en la página de inicio y fondo claro en las demás vistas.
+
+---
+
+## ⚙️ Instalación y ejecución
+
+1. Cloná el repositorio:
+   ```bash
+   git clone https://github.com/tu-usuario/pokedex-react.git
+   Accedé al directorio del proyecto:
+   ```
+
+cd pokedex-react
+
+Instalá las dependencias:
+
+npm install
+
+Iniciá el servidor de desarrollo:
+
+npm run dev
+
+Abrí tu navegador en http://localhost:5173
+
+📁 Estructura del proyecto
+
+src/
+├── componentes/
+│ ├── Navigation.jsx
+│ ├── Card.jsx
+│ ├── Loader.jsx
+│ └── PokemonList.jsx
+├── Context/
+│ └── PokemonContext.jsx
+└── PokemonProvider.jsx
+├── helper/
+│ └── helper.js
+├── pages/
+│ ├── Inicio.jsx
+│ ├── Buscador.jsx
+│ ├── PagPokemon.jsx
+│ └── ...
+
+📡 API utilizada
+Datos obtenidos desde la PokeAPI
+Endpoints principales utilizados:
+
+bash
+Copiar código
+https://pokeapi.co/api/v2/pokemon
+https://pokeapi.co/api/v2/pokemon/{id}
+
+👩‍💻 Autor
+Sol Perez
+📅 2025 – Diplomatura en Desarrollo Web Full Stack (UTNBA)

@@ -11,9 +11,9 @@ export const PagPokemon = () => {
 	const [pokemon, setPokemon] = useState({});
 
 	const { id } = useParams();
-console.log(id);
+
 	const fetchPokemon = async (idParam) => {
-		console.log("ID recibido desdela url:", idParam)
+	
 		const data = await getPokemonByID(idParam);
 		setPokemon(data);
 		setLoading(false);

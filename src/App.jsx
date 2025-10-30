@@ -1,16 +1,12 @@
-import { Routes, Route , BrowserRouter } from "react-router-dom";
-import Index from "./Views/Index.jsx"
-import Detalles from "./Views/Detalles.jsx"
+import { AppRouter } from "./AppRouter";
+import  PokemonProvider  from "./Context/PokemonProvider";
 
 function App () {
 
   return (
-    <BrowserRouter>
-    <Routes>
-      <Route path="/" element= {<Index/>} />
-      <Route path="/pokemon/:id" element= {<Detalles/>} />
-    </Routes>
-    </BrowserRouter>
+    <PokemonProvider>
+      <AppRouter />
+    </PokemonProvider>
   )
 }
 export default App;
